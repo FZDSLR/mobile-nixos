@@ -40,6 +40,7 @@ mobile-nixos.kernel-builder {
     ./0001-dts-mediatek-enable-ciri-touch-support.patch
     ./0001-mtk-mdp3-skip-mmsys-vpp-rsz-on-mt8188.patch
     ./0001-media-mediatek-decoder-av1-vsi-extension-mt8188-forc.patch
+    ./0001-arm64-dts-mediatek-mt8188-power-allocator.patch
   ];
   nativeBuildInputs = [ python3 ];
   isModular = true;
