@@ -3,6 +3,7 @@
 {
   imports = [
     ../families/mainline-chromeos
+    ./sound.nix
   ];
 
   mobile.hardware = {
